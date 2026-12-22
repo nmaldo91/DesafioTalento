@@ -1,0 +1,13 @@
+.env
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+scripts/*-result.txt
+scripts/git-*.txt
+scripts/verify-result.txt
+scripts/git-*.cmd
